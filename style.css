@@ -1,0 +1,33 @@
+body{
+  background:#020617;
+  font-family:Arial;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.card{
+  background:#0f172a;
+  padding:20px;
+  width:260px;
+  border-radius:12px;
+}
+
+.line{
+  height:14px;
+  background:#1e293b;
+  border-radius:6px;
+  margin-bottom:10px;
+  animation:pulse 1.5s infinite;
+}
+
+.line.short{
+  width:60%;
+}
+
+@keyframes pulse{
+  0%{opacity:.4}
+  50%{opacity:1}
+  100%{opacity:.4}
+}
